@@ -1,1 +1,38 @@
-The pseudocode image
+PSEUDOCODE: PHOTOGENICS EVENT COVERAGE PRICE CALCULATOR
+ICT 1202 Coursework One | Case 35, Version E | Evening Group 9
+
+START
+    OUTPUT program title, business name, group number
+    OUTPUT savings tip and list of services
+
+    INPUT coverageType
+    IF coverageType is not 1, 2 or 3 THEN
+        OUTPUT coverage type error
+    ELSE
+        INPUT hours
+        IF hours is not a whole number from 1 to 12 THEN
+            OUTPUT hours error
+        ELSE
+            IF hours <= 3 THEN
+                SET photoPrice = 400000
+                SET videoPrice = 600000
+                SET bothPrice = 900000
+            ELSE IF hours <= 6 THEN
+                SET photoPrice = 700000
+                SET videoPrice = 1000000
+                SET bothPrice = 1500000
+            ELSE
+                SET photoPrice = 1100000
+                SET videoPrice = 1600000
+                SET bothPrice = 2400000
+            END IF
+
+            SET saving = 0
+            IF coverageType = 1 THEN
+                SET packagePrice = photoPrice
+            ELSE IF coverageType = 2 THEN
+                SET packagePrice = videoPrice
+            ELSE
+                SET packagePrice = bothPrice
+                CALCULATE saving = photoPrice + videoPrice - bothPrice
+            END IF
