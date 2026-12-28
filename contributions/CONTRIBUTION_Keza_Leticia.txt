@@ -1,0 +1,11 @@
+Name:          Keza Leticia
+Reg. number:   VU-BSF-2607-1665-EVE
+Role:          Group leader and coder
+What I produced:I added the package prices and variables, the welcome screen, and the inputs for coverage type and hours with error checks.
+I also added the code that finds the package price, calculates the saving, and adds the editing fee to get the total.
+
+My personal test row: row5_Keza_Leticia.png
+
+My main commits;                     commit IDs:
+1.first code of the programme          9c9ec12
+2.my test screenshot by Keza Leticia   587b97e
