@@ -36,3 +36,41 @@ START
                 SET packagePrice = bothPrice
                 CALCULATE saving = photoPrice + videoPrice - bothPrice
             END IF
+  
+
+            SET saving = 0
+            IF coverageType = 1 THEN
+                SET packagePrice = photoPrice
+            ELSE IF coverageType = 2 THEN
+                SET packagePrice = videoPrice
+            ELSE
+                SET packagePrice = bothPrice
+                CALCULATE saving = photoPrice + videoPrice - bothPrice
+            END IF
+
+            CALCULATE total = packagePrice + 150000
+            OUTPUT total and payment options
+
+            INPUT paymentOption
+            IF paymentOption is not 1 or 2 THEN
+                OUTPUT payment option error
+            ELSE
+                IF paymentOption = 1 THEN
+                    SET amountNow = total
+                ELSE
+                    CALCULATE amountNow = total / 2
+                END IF
+                CALCULATE balance = total - amountNow
+                SET receiptNumber = computer time
+
+                OUTPUT receipt number, service, hours
+                OUTPUT package price, editing fee, total
+                OUTPUT payment option, amount to pay now, balance, status
+                IF coverageType = 3 THEN
+                    OUTPUT saving
+                END IF
+                OUTPUT thank-you message
+            END IF
+        END IF
+    END IF
+END
