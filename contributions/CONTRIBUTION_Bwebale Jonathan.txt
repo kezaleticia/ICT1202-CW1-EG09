@@ -1,0 +1,9 @@
+Name:          Bwebale Jonathan
+Reg. number:   VU-BSF-2607-4686-EVE
+Role:          Pseudocode writer
+What I produced:I developed the pseudocode for the Photogenics Event Coverage Price Calculator, including coverage selection, input validation, pricing calculations based on hours, and savings calculations for combined packages
+
+My personal test row: row6_Bwebale_Jonathan.png
+
+My main commits;                 short commit IDs;
+first part of the pseudocode     d8d0e75
