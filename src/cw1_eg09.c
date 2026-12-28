@@ -130,5 +130,151 @@ int main(void)
 
     total = packagePrice + EDITING_FEE;
 
+    /* ---------- Input 3: payment option ---------- */
+    printf("\n");
+    printf("YOUR BOOKING TOTAL:          UGX ");
+    if (total >= 1000000)
+    {
+        printf("%d,%03d,%03d\n", total / 1000000,
+               (total / 1000) % 1000, total % 1000);
+    }
+    else
+    {
+        printf("  %3d,%03d\n", total / 1000, total % 1000);
+    }
+
+    printf("\nSELECT PAYMENT OPTION\n");
+    printf("  [1] Pay in full\n");
+    printf("  [2] Pay 50%% deposit, balance later\n");
+    printf("Enter your selection (1 or 2): ");
+
+    if (scanf("%d%c", &paymentOption, &enterKey) != 2 || enterKey != '\n'
+        || paymentOption < 1 || paymentOption > 2)
+    {
+        printf("\n==========================================\n");
+        printf("!!              INPUT ERROR             !!\n");
+        printf("==========================================\n");
+        printf("Wrong input: PAYMENT OPTION\n");
+        printf("Please enter 1 or 2.\n");
+        printf("No receipt has been printed.\n");
+        printf("Please run the program again.\n");
+        printf("==========================================\n");
+        return 0;
+    }
+
+    if (paymentOption == 1)
+    {
+        amountNow = total;
+    }
+    else
+    {
+        amountNow = total / 2;
+    }
+    balance = total - amountNow;
+
+    /* Seconds counted by the computer clock: new number each second */
+    receiptNumber = (long) time(NULL);
+
+    /* ---------- Receipt ---------- */
+    printf("\n\n");
+    printf("==========================================\n");
+    printf("               PHOTOGENICS\n");
+    printf("       PHOTOGRAPHY & VIDEO COVERAGE\n");
+    printf("             BOOKING RECEIPT\n");
+    printf("==========================================\n");
+    printf("Receipt No : PG-%ld\n", receiptNumber);
+    printf("Served by  : PHOTOGENICS\n");
+    printf("------------------------------------------\n");
+
+    switch (coverageType)
+    {
+        case 1:
+            printf("Service    : Photography only\n");
+            break;
+        case 2:
+            printf("Service    : Video coverage only\n");
+            break;
+        default:
+            printf("Service    : Photography + Video\n");
+            break;
+    }
+    printf("Duration   : %d hour(s)\n", hours);
+    printf("------------------------------------------\n");
+    printf("Package price                UGX ");
+    if (packagePrice >= 1000000)
+    {
+        printf("%d,%03d,%03d\n", packagePrice / 1000000,
+               (packagePrice / 1000) % 1000, packagePrice % 1000);
+    }
+    else
+    {
+        printf("  %3d,%03d\n", packagePrice / 1000, packagePrice % 1000);
+    }
+    printf("%-29sUGX   %3d,%03d\n", "Editing fee",
+           EDITING_FEE / 1000, EDITING_FEE % 1000);
+    printf("------------------------------------------\n");
+    printf("TOTAL                        UGX ");
+    if (total >= 1000000)
+    {
+        printf("%d,%03d,%03d\n", total / 1000000,
+               (total / 1000) % 1000, total % 1000);
+    }
+    else
+    {
+        printf("  %3d,%03d\n", total / 1000, total % 1000);
+    }
+    printf("------------------------------------------\n");
+
+    if (paymentOption == 1)
+    {
+        printf("Payment    : Full payment\n");
+    }
+    else
+    {
+        printf("Payment    : 50%% deposit\n");
+    }
+    printf("Amount to pay now            UGX ");
+    if (amountNow >= 1000000)
+    {
+        printf("%d,%03d,%03d\n", amountNow / 1000000,
+               (amountNow / 1000) % 1000, amountNow % 1000);
+    }
+    else
+    {
+        printf("  %3d,%03d\n", amountNow / 1000, amountNow % 1000);
+    }
+
+    if (balance == 0)
+    {
+        printf("%-29sUGX         0\n", "Balance due later");
+        printf("Status     : PAY IN FULL NOW\n");
+    }
+    else
+    {
+        printf("Balance due later            UGX ");
+        if (balance >= 1000000)
+        {
+            printf("%d,%03d,%03d\n", balance / 1000000,
+                   (balance / 1000) % 1000, balance % 1000);
+        }
+        else
+        {
+            printf("  %3d,%03d\n", balance / 1000, balance % 1000);
+        }
+        printf("Status     : BALANCE DUE LATER\n");
+    }
+
+    if (coverageType == 3)
+    {
+        printf("------------------------------------------\n");
+        printf("%-29sUGX   %3d,%03d\n", "*** YOU SAVED ***",
+               saving / 1000, saving % 1000);
+    }
+
+    printf("==========================================\n");
+    printf("    Thank you for choosing PHOTOGENICS!\n");
+    printf("   We look forward to covering your event.\n");
+    printf("==========================================\n");
+
     return 0;
 }
