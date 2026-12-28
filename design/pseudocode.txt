@@ -25,18 +25,8 @@ START
                 SET photoPrice = 1100000
                 SET videoPrice = 1600000
                 SET bothPrice = 2400000
-            END IF
-
-            SET saving = 0
-            IF coverageType = 1 THEN
-                SET packagePrice = photoPrice
-            ELSE IF coverageType = 2 THEN
-                SET packagePrice = videoPrice
-            ELSE
-                SET packagePrice = bothPrice
-                CALCULATE saving = photoPrice + videoPrice - bothPrice
-            END IF
-  
+           
+ END IF
 
             SET saving = 0
             IF coverageType = 1 THEN
@@ -74,3 +64,6 @@ START
         END IF
     END IF
 END
+
+           
+           
