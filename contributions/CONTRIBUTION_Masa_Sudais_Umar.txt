@@ -1,0 +1,9 @@
+Name:          Masa Sudais Umar
+Reg. number:   VU-BSF-2607-5232-EVE
+Role:          Flowchart designer
+What I produced: I completed the flowchart by adding the total price (with the 150,000 fee), the payment options and balance, and the receipt. I also showed the saving for customers who choose both photo and video.
+
+My personal test row: row2_Masa_Sudais_Umar.png
+My main commits;                    commit IDs;
+final flowchart                      d4a48d1
+my test screenshot Masa Sudais Umar  195d489
