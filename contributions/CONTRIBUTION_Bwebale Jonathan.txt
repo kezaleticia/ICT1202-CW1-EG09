@@ -7,3 +7,4 @@ My personal test row: row6_Bwebale_Jonathan.png
 
 My main commits;                 short commit IDs;
 first part of the pseudocode     d8d0e75
+my test row6                     a738d10 
