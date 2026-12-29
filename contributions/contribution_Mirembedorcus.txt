@@ -1,0 +1,10 @@
+
+Personal contribution
+Name:          Mirembe Dorcus
+Reg. number:   VU-BSF-2607-4927-EVE
+Role:          Pseudocode writer
+What I produced:i completed the pricing, saving, and booking-checkout section of the pseudocode in design/pseudocode.txt,covering coverage-type package selection,bundle saving calculation, total calculation with the editing fee,payment-option validation, deposit and balance calculation,receipt generation and summary output
+
+  - My personal test row: tests/row7_Mirembe.png
+My main commits:my part of the contribution;e49dbd9
+  remove duplicate saving calculation in pseudocode; 2529f59
