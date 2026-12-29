@@ -1,3 +1,4 @@
+```text
 Repository: https://github.com/kezaleticia/ICT1202-CW1-EG09
 Final tag: cw1-final
 Commit ID: 
@@ -7,9 +8,14 @@ ICT 1202 Programming Fundamentals - Coursework One
 Evening Group 9 (EG09) | Case 35, Version E | Language: C
 
 1. PROJECT OVERVIEW
-PHOTOGENICS is a C program for a small events company. It calculates the price of one photography, video, or combined photography-and-video booking using the coverage-hours band. It adds the fixed editing fee and prints a booking receipt in Uganda Shillings (UGX).
+PHOTOGENICS is a C program for a small events company. It calculates the price of one
+photography, video, or combined photography-and-video booking using the coverage-hours
+band. It adds the fixed editing fee and prints a booking receipt in Uganda Shillings
+(UGX).
 
-The program asks for the coverage type, coverage hours, and payment option. It rejects invalid entries with an error message naming the incorrect input and does not print a receipt for an invalid booking.
+The program asks for the coverage type, coverage hours, and payment option. It rejects
+invalid entries with an error message naming the incorrect input and does not print a
+receipt for an invalid booking.
 
 2. GROUP MEMBERS AND ROLES
 1. Keza Leticia
@@ -67,8 +73,10 @@ Hours       Photography       Video             Photography + Video
 A fixed editing fee of UGX 150,000 is added to every booking.
 
 4. OUR EXTENSIONS
-1. Payment choice: pay in full or pay a 50% deposit. The receipt shows the amount to pay now and any remaining balance.
-2. Savings information: a savings tip appears before the service is selected. For combined photography and video bookings, the receipt displays the exact saving.
+1. Payment choice: pay in full or pay a 50% deposit. The receipt shows the amount to pay
+   now and any remaining balance.
+2. Savings information: a savings tip appears before the service is selected. For combined
+   photography and video bookings, the receipt displays the exact saving.
 3. Automatic receipt number: the receipt number is generated using the computer clock.
 
 5. REPOSITORY CONTENTS
@@ -96,12 +104,18 @@ Linux or macOS: ./photogenics
 5. Read the printed receipt.
 
 9. TESTING EVIDENCE
-The tests/ folder contains screenshots for all test-data rows 0 to 9 for Case 35, Version E. It also contains each member's personal test-row screenshot, named row<number>_<MemberName>.png (for example, row5_Kabugo_Elijah.png).
+The tests/ folder contains screenshots for all test-data rows 0 to 9 for Case 35, Version
+E. It also contains each member's personal test-row screenshot, named
+row<number>_<MemberName>.png (for example, row5_Kabugo_Elijah.png).
 
-Rows 0 to 7 are valid test cases. Rows 8 and 9 are invalid-input tests. Their screenshots must show the named input error and must not show a booking receipt.
+Rows 0 to 7 are valid test cases. Rows 8 and 9 are invalid-input tests. Their screenshots
+must show the named input error and must not show a booking receipt.
 
 10. LIMITATIONS
 - The program processes one booking per run; it does not use a loop for multiple bookings.
-- The receipt number is based on the computer clock in seconds. Two bookings generated in the same second may have the same number.
+- The receipt number is based on the computer clock in seconds. Two bookings generated in
+   the same second may have the same number.
 - The program displays payment amounts but does not collect, transfer, or store payments.
-- The computer clock must be set correctly for the receipt number to reflect the current time.
+- The computer clock must be set correctly for the receipt number to reflect the current
+   time.
+```
