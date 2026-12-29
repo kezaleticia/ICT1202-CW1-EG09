@@ -1,0 +1,12 @@
+Name:          Tumusiime Paul
+Reg. number:   VU-BSF-2607-1359-EVE
+Role:          Tester and documenter
+
+What I produced:I tested the program with test rows 0 to 9 and took screenshots of the results. The valid rows gave the correct totals, and the wrong inputs in rows 8 and 9 were rejected.
+
+My personal test row: row9_Tumusiime_Paul.png
+
+My main commits;                            commit IDs;
+1.programme tests 0 to 9                    50f7533
+2.these are our design decisions            ca85be4
+3.this is my personal test row              a502c4f
