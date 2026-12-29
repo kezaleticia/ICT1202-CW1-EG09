@@ -1,0 +1,12 @@
+Name:          Kabugo Elijah
+Reg. number:   VU-BCS-2607-0405-EVE
+Role:          Coder and readme file writer
+What I produced: I completed the second part of the C program, which covers the payment options with input checking, the deposit and balance calculation, and the printed receipt, and I also wrote the README file.
+
+My personal test row: row5_Kabugo_Elijah.png
+
+My main commits;            commit IDs;
+final source code           5146edf
+my test row Kabugo Elijah   b07bf6a
+final README                41558b8
+final README file           0b1a9f6
