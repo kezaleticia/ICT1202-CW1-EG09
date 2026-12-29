@@ -1,1 +1,38 @@
-These are our design decisions
+DESIGN DECISION LOG
+ICT 1202 Coursework One | Case 35, Version E | Evening Group 9
+
+Decision 1: How to store money
+We chose:           int, in whole shillings.
+We also considered: float.
+Why:                UGX has no cents and every rate is a whole number, so the totals are exact.
+
+Decision 2: How to store the rates
+We chose:           Named constants with #define.
+We also considered: Typing the numbers inside the calculations.
+Why:                Each price is written once, has a clear name and is easy to change when the client changes a price.
+
+Decision 3: How to choose the hours band
+We chose:           if, else if, else using hours <= 3 and hours <= 6.
+We also considered: Three separate if statements with both limits, or a switch with 12 cases.
+Why:                The hours were already checked to be 1 to 12, so two conditions cover all three bands and 3, 4, 6 and 7 fall in the correct band.
+
+Decision 4: How to choose the service
+We chose:           switch on coverageType.
+We also considered: if, else if, else.
+Why:                The service is a fixed code (1, 2 or 3). A switch shows each choice clearly, while bands are ranges and suit if.
+
+Decision 5: How to handle wrong input
+We chose:           Check each value as soon as it is typed, name the wrong input, then end.
+We also considered: Checking all values at the end, or using a default value.
+Why:                The user learns the mistake at once and no wrong receipt can be printed. We also check that Enter follows the number, so 1.5 or 2abc is rejected.
+
+Decision 6: How to make the receipt number
+We chose:           The computer time in seconds, using time().
+We also considered: Always printing 001, asking the user to type a number, or saving a counter in a file.
+Why:                A counter starting at 1 would repeat each time the program runs. The time changes every second and needs one line. Files have not been taught.
+
+Decision 7: How to show large amounts
+We chose:           Commas using / and % inside if statements.
+We also considered: Printing the plain number, such as 1500000.
+Why:                1,500,000 is easier for a customer to read. It uses only operators and if.
+
