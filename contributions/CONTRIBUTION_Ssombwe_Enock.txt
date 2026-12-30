@@ -1,0 +1,10 @@
+Name:          Ssombwe Enock
+Reg. number:   VU-BIT-2607-1612-EVE
+Role:          Problem analyst
+What I produced: I wrote the list of rules for our program: the allowed inputs, package prices, editing fee, total, payment options, savings and receipt number.
+
+My personal test row: row2_Ssombwe_Enock.png
+
+My main commits;                  short commit IDs;
+1.first list of rules part        451db1e
+2.my personal test row            8bbc8ae
