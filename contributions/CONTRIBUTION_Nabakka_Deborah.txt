@@ -1,0 +1,17 @@
+Name: Nabakka Deborah
+
+Reg. number: VU-BIT-2607-1592-EVE
+
+Role: Flowchart designer
+
+What I produced
+I created the first half part of the flowchart for the photogenics Event Coverage Price calculator showing the start, input, output and included a decision to check whether the coverage type is valid(1,2 and 3).
+I added a calculation for customers savings and included error massages for valid coverage type and hours. 
+I commited the initial flowchart document to the repository.
+I took my personal test row screen shot for the test evidence.
+
+My personal test row: row2_Nabakka_Deborah.png
+
+My main commits;                        commit IDs; 
+1.half part of the flowchart:             b4bffdd
+2.row2 screenshot :                       44a2f68
