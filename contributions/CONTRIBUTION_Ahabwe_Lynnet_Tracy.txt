@@ -1,0 +1,10 @@
+Name:          Ahabwe Lynnet Tracy
+Reg. number:   VU-BSF-2607-4926-EVE
+Role:          Problem analyst
+What I produced: I developed the Input-Process-Output (IPO) table. I identified the required system inputs, outlined the processing requirements for determining service prices based on coverage type and booking hours, and specified the expected outputs. I also included valid and invalid input conditions.
+  
+My personal test row: row6_Ahabwe_Lynnet_Tracy.png
+
+My main commits:					short commit IDs:
+Add IPO table for Version E				 4a0b7a1
+Add personal test row for Ahabwe Lynnet Tracy  		 b45c8e3
